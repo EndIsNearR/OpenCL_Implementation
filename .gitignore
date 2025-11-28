@@ -52,3 +52,4 @@ C:/OpenCL/
 # Keep sample images for demonstration
 !sample_images/original/*.jpg
 !sample_images/grayscale/*.jpg
+~$signment03_Brief_Report.docx
