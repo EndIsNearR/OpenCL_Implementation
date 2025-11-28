@@ -1,0 +1,54 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.def
+
+# Compiled files
+image_processor
+image_processor.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dataset (too large for version control)
+ISIC_2020_Test_JPEG/
+ISIC_2020_Grayscale_Output/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+Makefile
+
+# OS specific
+Thumbs.db
+desktop.ini
+
+# Backup files
+*_backup.*
+*.orig
+
+# OpenCL setup files (system-specific)
+C:/OpenCL/
+
+# Keep sample images for demonstration
+!sample_images/original/*.jpg
+!sample_images/grayscale/*.jpg
